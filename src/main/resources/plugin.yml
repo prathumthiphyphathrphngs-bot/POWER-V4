@@ -1,0 +1,10 @@
+name: Power
+version: 1.0.0
+main: me.thunder.PowerPlugin
+api-version: '1.21'
+commands:
+  power:
+    description: ดูสูตรคราฟพลัง
+permissions:
+  power.admin:
+    default: op
